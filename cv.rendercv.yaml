@@ -14,13 +14,16 @@ cv:
   sections:
     education:
       - institution: Massachusetts Institute of Technology
+        location: "Cambridge, MA"
         area: Electrical Engineering and Computer Science (Candidate)
         degree: BS
         start_date: 2023-09
         end_date: 2027-05
+        highlights:
+          - "GPA: 4.7/5.0"
     research_experience:
       - company: MIT CSAIL
-        position: "Student Researcher ([SuperUROP](https://superurop.mit.edu/scholars/kyle-a-williams/?scholar-cohort=962&scholar-page=1) 2026)"
+        position: "Student Researcher ([SuperUROP](https://superurop.mit.edu/scholars/kyle-a-williams/) 2026)"
         location: Cambridge, MA
         start_date: 2026-09
         end_date: present
