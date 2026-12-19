@@ -71,7 +71,7 @@ cv:
         highlights:
           - Improved database integrity through implementation of Lambda function
           - Learned various AWS technologies, including DynamoDB, CDK, EventBridge
-    technologies:
+    skills:
       - label: Languages
         details: Python, JavaScript, TypeScript, Java, SQL, Rust, MATLAB, C
       - label: Technologies
