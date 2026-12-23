@@ -27,7 +27,7 @@ cv:
           - "GPA: 4.7/5.0"
           - "Notable courses: linear algebra and optimization, matrix calculus, abstract algebra, differential equations, probability and statistics, discrete math, algorithms, formal logic, circuits, controls, digital design, computer architecture, systems architecture"
     publications:
-      - title: Optimization of Precipitate Segmentation Through Linear Genetic Programming of Image Processing (in review at *Fusion Science and Technology*)
+      - title:  Optimization of Focused Ion Beam Cross-Section Scanning-Electron-Micrograph Filtering Algorithms Through Linear Genetic Programming (accepted by *Fusion Science and Technology*)
         doi: 10.48550/ARXIV.2602.07310
         authors:
           - "**K. A. Williams**"

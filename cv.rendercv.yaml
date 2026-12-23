@@ -64,7 +64,7 @@ cv:
         start_date: 2022-06
         end_date: 2022-08
     publications:
-      - title: Optimization of Precipitate Segmentation Through Linear Genetic Programming of Image Processing (in review)
+      - title: Optimization of Focused Ion Beam Cross-Section Scanning-Electron-Micrograph Filtering Algorithms Through Linear Genetic Programming (accepted)
         doi: 10.48550/ARXIV.2602.07310
         authors:
           - "**K. A. Williams**"
